@@ -121,4 +121,4 @@ Share missing after a wipe? Rebuild it with [a file share](<first-file-share>). 
 - Skip reversing source and destination.
 - Skip this until the backup listing shows real files.
 
-[A Digifender product](https://digifender.com/) · [Draft terms](https://digifender.com/legal/labthrift/terms) · [Draft privacy policy](https://digifender.com/legal/labthrift/privacy) · [Draft cookie notice](https://digifender.com/legal/labthrift/cookies) · [All draft policies](https://digifender.com/legal/labthrift) · [Legal contact](mailto:legal@digifender.com)
+[A Digifender product](https://digifender.com/) · [Terms](https://digifender.com/legal/labthrift/terms) · [Privacy policy](https://digifender.com/legal/labthrift/privacy) · [Cookie notice](https://digifender.com/legal/labthrift/cookies) · [All policies](https://digifender.com/legal/labthrift) · [Legal contact](mailto:legal@digifender.com)
