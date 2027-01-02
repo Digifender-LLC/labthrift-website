@@ -2,6 +2,7 @@ node_modules
 package.json
 package-lock.json
 wrangler.jsonc
+wrangler.digifender.jsonc
 README.md
 research
 guides/_index-adjacent.html

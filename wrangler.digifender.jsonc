@@ -1,0 +1,29 @@
+// Digifender LLC, the new home of this Worker. Same as wrangler.jsonc (Enders Account),
+// except for the account, the database and the custom domain, which is added at cutover.
+{
+  "name": "labthrift",
+  "account_id": "70e564ecc2b7723213dfc21bf1717e6f",
+  "compatibility_date": "2026-08-21",
+  "main": "worker/index.js",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "METRICS",
+      "database_name": "labthrift-metrics",
+      "database_id": "a234f68c-c0bd-4c8d-b985-c04e1c62c952",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}
